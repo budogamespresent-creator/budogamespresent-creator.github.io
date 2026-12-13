@@ -1,13 +1,25 @@
 {
   "mail": [
     {
-      "id": "yayin1",
+      "id": "instagram1",
       "d": "13.12.2026",
       "ic": "star",
-      "c": "#e8c170",
-      "t": ["Lunavale yayında! 🎉", "Lunavale is live! 🎉"],
-      "b": ["Oyunu oynadığın için teşekkürler! Yeni etkinlikler, kupon kodları ve hediyeler için Instagram'da bizi takip et: @budo.games", "Thanks for playing! Follow us on Instagram for events, codes and gifts: @budo.games"],
-      "r": {"g": 200}
+      "c": "#e070c0",
+      "t": ["Bizi Instagram'da takip et 📷", "Follow us on Instagram 📷"],
+      "b": ["Etkinlikler, kupon kodları ve yeni kahramanlar ilk olarak Instagram'da! @budo.games hesabını takip et, 100 elmas senin.", "Events, gift codes and new heroes are announced first on Instagram! Follow @budo.games and get 100 gems."],
+      "r": {"gm": 100},
+      "u": "https://www.instagram.com/budo.games/",
+      "bt": ["Takip et", "Follow"]
+    },
+    {
+      "id": "puan1",
+      "d": "13.12.2026",
+      "ic": "bolt",
+      "c": "#9fc4ff",
+      "t": ["Lunavale'yi beğendin mi?", "Enjoying Lunavale?"],
+      "b": ["Küçük bir ekibiz ve her yorum bize çok yardımcı oluyor. Oyunu beğendiysen ya da bir önerin varsa Play Store'da fikrini yazar mısın?", "We're a tiny team and every review helps a lot. If you enjoy the game or have an idea, would you share your thoughts on the Play Store?"],
+      "u": "https://play.google.com/store/apps/details?id=com.budogames.moonvale",
+      "bt": ["Play Store'da değerlendir", "Review on Play Store"]
     }
   ],
   "codes": []
