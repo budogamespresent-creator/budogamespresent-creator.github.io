@@ -1,6 +1,25 @@
 {
   "mail": [
     {
+      "id": "guncelle_1021",
+      "d": "18.12.2026",
+      "ic": "bolt",
+      "c": "#7fd0ff",
+      "t": [
+        "Yeni güncelleme çıktı! 🎁 200 elmas",
+        "New update is out! 🎁 200 gems"
+      ],
+      "b": [
+        "Lunavale 1.0.21 yayında: ekipman artık çok daha güçlü, ilk dalgalar daha aksiyonlu ve hafta sonuna özel her şey %50 indirimli! Güncelleyip oyunu açınca 200 elmas hediyeni hemen alırsın. (Zaten güncellediysen hediyen ana menüde seni bekliyor.)",
+        "Lunavale 1.0.21 is out: gear is much stronger, early waves are more action-packed and everything is 50% off this weekend! Update and open the game to get 200 free gems. (Already updated? Your gift is waiting in the main menu.)"
+      ],
+      "u": "https://play.google.com/store/apps/details?id=com.budogames.moonvale",
+      "bt": [
+        "Şimdi Güncelle",
+        "Update Now"
+      ]
+    },
+    {
       "id": "instagram1",
       "d": "13.12.2026",
       "ic": "star",
