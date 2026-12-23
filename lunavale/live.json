@@ -10,8 +10,8 @@
         "The big update is out! 🎁 200 gems"
       ],
       "b": [
-        "Lunavale 1.0.23 yayında: yepyeni Macera modu, 3B kahramanlar ve yaratıklar, yenilenen menüler ve müzikler! Güncelleyip oyunu açınca 200 elmas hediyeni hemen alırsın. (Zaten güncellediysen hediyen ana menüde seni bekliyor.)",
-        "Lunavale 1.0.23 is out: an all-new Adventure mode, 3D heroes and monsters, new menus and music! Update and open the game to get 200 free gems. (Already updated? Your gift is waiting in the main menu.)"
+        "Lunavale 1.0.24 yayında: yepyeni Macera modu, 3B kahramanlar ve yaratıklar, yenilenen menüler ve müzikler! Bu sürümde fps düşüşü de düzeltildi, elit yaratıklar artık daha kolay ölüyor. Güncelleyip oyunu açınca 200 elmas hediyeni hemen alırsın. (Zaten güncellediysen hediyen ana menüde seni bekliyor.)",
+        "Lunavale 1.0.24 is out: an all-new Adventure mode, 3D heroes and monsters, new menus and music! This version also fixes low fps, and elite monsters go down faster. Update and open the game to get 200 free gems. (Already updated? Your gift is waiting in the main menu.)"
       ],
       "u": "https://play.google.com/store/apps/details?id=com.budogames.moonvale",
       "bt": [
@@ -86,7 +86,7 @@
   ],
   "sale": null,
   "latest": {
-    "v": "1.0.23"
+    "v": "1.0.24"
   },
   "sale2": {
     "pct": 25,
